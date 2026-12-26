@@ -1,0 +1,9 @@
+.DS_Store
+*.zip
+*.app/
+*.ipa
+*.atlas
+*.mobileprovision
+*.p12
+xcuserdata/
+DerivedData/
