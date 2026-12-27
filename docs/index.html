@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#060609">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Forma Anatomy">
+<meta name="description" content="Add Forma Anatomy to your iPad Home Screen and install the full offline library using Safari.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Forma Anatomy</title>
+<link rel="manifest" href="app.webmanifest">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="install.css">
+<script src="archive.js" defer></script>
+<script src="store.js" defer></script>
+<script src="install.js" defer></script>
+</head>
+<body>
+<header><div class="brand"><img src="icon.png" width="40" height="40" alt="">Forma <span>Anatomy</span></div>
+<a href="https://github.com/ymoustafa1/forma-anatomy/blob/main/iPad/README.md" target="_blank" rel="noopener">iPad guide <span aria-hidden="true">↗</span></a></header>
+<main>
+<div class="copy">
+<div class="kicker">iPad edition &nbsp; / &nbsp; 2.0</div>
+<h1 id="headline">Your offline<br><em>anatomy atlas</em></h1>
+<noscript>Enable JavaScript in Safari to set up the app.</noscript>
+<div id="steps">
+<p class="lead">Free on iPadOS 17 or later. Start in Safari on your iPad with about 5 GB free.</p>
+<ol>
+<li><h2>Download the library</h2><p>Keep the ZIP in Files → Downloads. Leave it zipped.</p>
+<a class="button" id="download" href="https://github.com/ymoustafa1/forma-anatomy/releases/download/v2.0.0/Forma-Anatomy-2.0.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download ZIP <span>1.42 GB</span></a></li>
+<li><h2>Add this page to your Home Screen</h2><p>Tap <svg viewBox="0 0 24 24" aria-label="Share icon"><path d="M8 9H4v12h16V9h-4M12 14V2m-4 4 4-4 4 4"/></svg> <b>Share</b> → <b>Add to Home Screen</b>. If needed, tap <b>More</b>. Leave <b>Open as Web App</b> on and tap <b>Add</b>.</p></li>
+<li><h2>Open the new Forma Anatomy icon</h2><p>Stay online for the first launch. Tap <b>Choose ZIP</b> there and select the file you downloaded.</p></li>
+</ol>
+<button class="text" id="instead" hidden>Install in this browser instead →</button>
+</div>
+<div id="install" hidden>
+<p class="lead" id="prompt">In Files, choose <strong>Forma-Anatomy-2.0.zip</strong> from Downloads. The file stays on your device.</p>
+<input type="file" id="file" hidden>
+<button class="button" id="pick" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2ZM3 10h18"/></svg><span id="pickText">Choose ZIP</span></button>
+<div id="transfer" hidden>
+<div class="meter"><progress id="bar" value="0" max="100"></progress><output id="percent">0%</output></div>
+<p id="stage"></p>
+</div>
+<a class="button" id="open" href="viewer/index.html" hidden>Open Forma Anatomy →</a>
+<p id="extra">Keep this window open while the library installs. If interrupted, choose the same ZIP again to resume.</p>
+<details id="help"><summary>Can’t find the ZIP?</summary><p>Return to Safari and download the <a href="https://github.com/ymoustafa1/forma-anatomy/releases/download/v2.0.0/Forma-Anatomy-2.0.zip" target="_blank" rel="noopener">full library</a>. Wait for the download to finish. In Files, check Downloads under iCloud Drive or On My iPad. If the file shows a cloud icon, download it to this iPad first.</p></details>
+</div>
+<p role="status" aria-live="polite" id="status"></p>
+<button class="text" hidden id="retry">Reload installer</button>
+</div>
+<figure><img src="portrait.webp" width="1250" height="1250" alt="Atlas view with facial muscles and skull side by side"></figure>
+</main>
+<footer><span>330 views &nbsp; · &nbsp; 19 guided lessons &nbsp; · &nbsp; 200 questions</span><span>For study only &nbsp; · &nbsp; <a href="https://github.com/ymoustafa1/forma-anatomy/blob/main/CREDITS.txt" target="_blank" rel="noopener">Credits</a></span></footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' blob: data:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'">
+  <link rel="icon" href="assets/mark.png">
+  <link rel="manifest" href="../app.webmanifest">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="stylesheet" href="../bridge.css">
+  <script src="../bridge.js"></script>
+  <title>Forma Anatomy</title>
+  <link rel="stylesheet" href="atlas.css">
+  <link rel="stylesheet" href="practice.css">
+  <link rel="stylesheet" href="languages.css">
+  <link rel="stylesheet" href="launch.css">
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="quiz.css">
+  <link rel="stylesheet" href="hints.css">
+  <link rel="stylesheet" href="tour.css">
+  <link rel="stylesheet" href="precision.css">
+  <link rel="stylesheet" href="guided.css">
+  <link rel="preload" as="image" href="assets/forma.webp">
+</head>
+<body>
+<main id="studio" aria-label="Anatomy viewer">
+  <div id="viewport">
+    <canvas id="model" aria-label="3D anatomy. Drag to rotate, right-drag to move, and scroll to zoom. Search to select with the keyboard." tabindex="0"></canvas>
+    <div id="pins"></div>
+    <div id="pointer"></div>
+    <div id="gauge"></div>
+    <div id="axes"></div>
+    <div id="badge"></div>
+    <div id="busy" hidden><div class="ring"></div><span>Opening model</span></div>
+    <section id="card" aria-live="polite"></section>
+  </div>
+  <nav id="history" aria-label="View history"></nav>
+  <nav id="top" aria-label="Application tools"></nav>
+  <nav id="tools" aria-label="Study tools"></nav>
+  <nav id="dock" aria-label="Model controls"></nav>
+  <div id="foot"></div>
+  <div id="shortcuts"></div>
+  <div id="explain"></div>
+  <aside id="pane" aria-label="Inspector" hidden></aside>
+  <div id="sheet" hidden></div>
+  <section id="mode"></section>
+  <canvas id="ink" hidden></canvas>
+  <nav id="drawbar" aria-label="Annotation controls" hidden></nav>
+  <button id="restore" data-do="zen" aria-label="Show interface" title="Show interface  H" hidden></button>
+</main>
+<article id="library" aria-label="Anatomy library" hidden></article>
+<dialog id="modal"></dialog>
+<output id="message" role="status" hidden></output>
+<div id="start" aria-label="Forma Anatomy">
+  <div class="identity">
+    <div class="loadingArt" aria-hidden="true"><img alt="" width="1250" height="1250" src="assets/forma.webp" fetchpriority="high"></div>
+    <div class="welcome">
+      <h1>Forma <span>Anatomy</span></h1>
+      <div id="progress" aria-hidden="true"><i></i></div>
+      <p id="status" role="status">Opening your library…</p>
+    </div>
+  </div>
+</div>
+<script type="module" src="atlas.js"></script>
+</body></html>
