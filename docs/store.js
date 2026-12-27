@@ -30,4 +30,3 @@ const readBlock = key => access('readonly', table => table.get(key));
 const allKeys = async () => new Set(await access('readonly', table => table.getAllKeys()));
 const writeBlock = (key,data) => access('readwrite', table => table.put(data,key));
 const isComplete = keys => Object.values(archive.files).every(info => info[4].every(hash => keys.has(hash)));
-

@@ -20,16 +20,20 @@ The archive is the same one used for the Mac edition. The iPad installer reads t
 ## 2. Add the app to your Home Screen
 
 1. Return to the [installer page](https://ymoustafa1.github.io/forma-anatomy/) in Safari. Make sure the address starts with **ymoustafa1.github.io**, not the GitHub release page or this guide.
-2. Tap **Share** (the square with an upward arrow), then **Add to Home Screen**. If the action is hidden, scroll the actions or tap **More** or **View More**.
+2. Tap **Share** (the square with an upward arrow), then **Add to Home Screen**. If the action is hidden, scroll down or tap **View More** below the sharing options. The **More** button next to the app icons shows sharing destinations.
 3. Leave **Open as Web App** on if your version offers it. Tap **Add**.
 4. Go to your Home Screen. Open the new **Forma Anatomy** icon while connected to the internet. This first launch saves the small app shell for offline use.
 
 ## 3. Import the full library once
 
-1. Inside the new app, tap **Choose ZIP**. If asked, choose **Choose Files**. Browse to Downloads and select **Forma-Anatomy-2.0.zip**.
+1. Inside the new app, tap **Choose ZIP**. If prompted, tap **Choose File**. Browse to Downloads and select **Forma-Anatomy-2.0.zip**. Tap **Open** if shown.
 2. Keep the app open while it checks the files. If you switch apps or lock the screen and installation stops, reopen the icon and select the same ZIP to resume.
 3. Tap **Open Forma Anatomy**. Check that the 3D head appears. Drag to rotate, pinch to zoom and tap a structure to see its name.
 4. Test offline access by disconnecting from the internet and reopening the icon. Open another study from **Model library**. After checking this, you can remove the downloaded ZIP from Files to free space, or keep it as a recovery copy.
+
+<img src="../images/ipad-import.png" alt="The library is being checked in the Home Screen app" width="30%"> <img src="../images/ipad-complete.png" alt="The installation has finished and the Open Forma Anatomy button is available" width="30%"> <img src="../images/ipad-open.png" alt="The first 3D study on the Home Screen app" width="30%">
+
+*The iPad Air simulator shows installation progress, the completed import and the first study.*
 
 ## Save your work
 

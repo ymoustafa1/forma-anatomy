@@ -49,8 +49,7 @@ with path.open('rb') as data, ZipFile(path) as archive:
     ui = archive.read(prefix+'ui.js').decode()
     needle = 'export function download(data,name){'
     assert ui.count(needle) == 1
-    (out/'viewer/ui.js').write_text(ui.replace(needle, needle+'\n  if(window.formaSave)return window.formaSave(data,name);'))
+    (out/'viewer/ui.js').write_text(ui.rstrip().replace(needle, needle+'\n  if(window.formaSave)return window.formaSave(data,name);') + '\n')
     info = dict(name=name, size=path.stat().st_size, block=block_size, hash=expected, files=files)
     (out / 'archive.js').write_text('const archive = '+json.dumps(info, separators=(',', ':'))+';\n')
 print(len(files),'resources,',sum(len(f[4]) for f in files.values()),'verified blocks')
-

@@ -42,7 +42,7 @@ Version 2.0 is a complete installer. For updates, follow the instructions on the
 
 ## Scope and verification
 
-The Mac test opened all 330 views. The iPad target compiled for arm64, and an iPad Air simulator ran the viewer in both orientations. Installation on a physical device, Pencil input, AirPrint and AR have not been verified.
+The Mac test opened all 330 views. The native iPad target compiled for arm64. In the iPad Air simulator, the Safari Home Screen app imported the original ZIP, opened the 3D head and kept a muscle selected through rotation. Separate WebKit tests opened studies and a CT scan with the web server stopped. Installation on a physical device, Pencil input, AirPrint and AR have not been verified.
 
 For noncommercial anatomy study. The app has not undergone clinical validation. Check anatomical details against course materials. Do not use it for diagnosis, treatment or procedural planning. Keep the [model credits and licence notices](CREDITS.txt) with the application and source.
 

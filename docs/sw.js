@@ -1,7 +1,7 @@
 'use strict';
 importScripts('./archive.js','./store.js');
 const cachePrefix = 'forma-installer-' + self.registration.scope;
-const cacheID = cachePrefix + 'v1';
+const cacheID = cachePrefix + 'v2';
 const shell = ['index.html','app.webmanifest','icon.png','icon-192.png','icon-512.png','portrait.webp','install.css','install.js',
   'archive.js','store.js','bridge.js','bridge.css','viewer/index.html','viewer/ui.js'];
 const root = new URL(self.registration.scope);
@@ -64,11 +64,14 @@ self.addEventListener('fetch', event => {
   const path = decodeURIComponent(url.pathname.slice(root.pathname.length)) || 'index.html';
   if (shell.includes(path)) {
     const file = new URL(path,root);
-    event.respondWith(caches.open(cacheID).then(async c => (await c.match(file)) || fetch(file)));
+    event.respondWith(caches.open(cacheID).then(async cache => {
+      if (path === 'viewer/index.html' && req.mode === 'navigate' && !isComplete(await allKeys()))
+        return Response.redirect(new URL('?setup',root));
+      return (await cache.match(file)) || fetch(file);
+    }));
     return;
   }
   if (!path.startsWith('viewer/')) return;
   const key = path.slice(7);
   if (Object.hasOwn(archive.files,key)) event.respondWith(resource(key,archive.files[key],req));
 });
-
